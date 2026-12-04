@@ -1,6 +1,26 @@
 # FinSight — Modern Personal Banking & Financial Insights App
 
-FinSight is a full-stack Next.js 14 (App Router, TypeScript, Tailwind CSS) personal banking and financial management platform built from the FinSight project specification.
+## About
+
+**FinSight** is a modern personal banking and financial management web application designed to eliminate fragmented financial tracking across multiple accounts. Instead of switching between separate banking portals, FinSight consolidates linked bank balances, recent transactions, categorized spending analytics, monthly budgets, savings goals, and fund transfers into a single, intuitive real-time dashboard.
+
+### Why FinSight?
+- **Centralized Financial Overview**: View all connected bank accounts and total balances in one unified workspace.
+- **Real-Time Tracking & Smart Alerts**: Get instant balance updates, automatic transaction categorization, unusual-activity flags, and budget threshold warnings (`80%` / `100%`).
+- **Actionable Insights & Goal Planning**: Visualize spending patterns with interactive charts, track savings progress, and get monthly savings pace recommendations.
+- **Multi-Country Currency Support**: Built primarily for **India (`INR ₹`)** alongside **USA (`USD $`)** and **UK (`GBP £`)** with instant switching from the header or settings.
+
+### Tech Stack
+- **Frontend**: Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, Radix UI, Lucide Icons
+- **Data Visualization**: Chart.js (`react-chartjs-2`), `react-countup`
+- **Backend & Security**: Next.js API Routes, Zod validation, `scrypt` salted password hashing, `aes-256-gcm` encryption, HMAC-SHA256 signed HTTP-only session cookies, optional 2FA/MFA, and Nodemailer SMTP recovery
+
+### Project Credits
+Real-Time / Field-Based Research Project (2024–2025) — Department of Computer Science and Engineering, **CVR College of Engineering** (Affiliated to JNTUH, Hyderabad)
+- **Authors**: K. Jalaja (`23B81A0517`), Rajeevi Madhireddy (`23B81A0540`), Sowmith Bachu (`23B81A0548`)
+- **Project Guide**: Dr. S. Srinivasulu
+
+---
 
 ## Key Features Implemented
 
@@ -11,9 +31,9 @@ FinSight is a full-stack Next.js 14 (App Router, TypeScript, Tailwind CSS) perso
 - **Centralized Banking Dashboard (`/`)**
   - Combined balance summary with animated `CountUp` and `Chart.js` Doughnut chart across linked accounts
   - Real-time polling sync (`Live Sync`) + Smart Notifications Center (transaction alerts, budget warnings, goal milestones, fraud flags)
-  - Configurable dashboard widgets, custom spending categories, and Light / Dark theme switching
+  - Multi-country currency switcher (`India INR ₹` default, `USA USD $`, `UK GBP £`), configurable dashboard widgets, custom spending categories, and Light / Dark theme switching
 - **Plaid-Style Bank Linking (`Connect Bank`)**
-  - Interactive institution picker modal with search across 12 banks/credit unions (Chase, Bank of America, Wells Fargo, Citibank, US Bank, Capital One, PNC, USAA, American Express, TD Bank, Regions, Navy Federal)
+  - Interactive institution picker modal with search across 17 banks/credit unions, including Indian banks (`State Bank of India`, `HDFC Bank`, `ICICI Bank`, `Axis Bank`, `Kotak Mahindra Bank`) and international institutions (`Chase`, `Bank of America`, `Wells Fargo`, `Citibank`, `U.S. Bank`, `Capital One`, `PNC Bank`, `USAA`, `American Express`, `TD Bank`, `Regions Bank`, `Navy Federal Credit Union`)
 - **Transaction Tracking & Categorization**
   - Bank-tabbed Recent Transactions and full searchable/filterable Transaction History
   - Automatic keyword-based transaction categorization (`Food and Dining`, `Travel`, `Subscriptions`, `Shopping`, `Bills & Utilities`, `Savings`, `Transfer`, `Income`)
@@ -45,8 +65,8 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 Copy `.env.local.example` to `.env.local` (already created at the project root) and fill in your SMTP credentials (for example, a Gmail App Password):
 ```env
 SMTP_HOST=smtp.gmail.com
-SMTP_PORT=465
-SMTP_SECURE=true
+SMTP_PORT=587
+SMTP_SECURE=false
 SMTP_USER=your-email@gmail.com
 SMTP_PASS=your-16-char-app-password
 SMTP_FROM=FinSight Security <your-email@gmail.com>
