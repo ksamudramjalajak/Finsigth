@@ -1,0 +1,147 @@
+export interface InstitutionOption {
+  id: string;
+  name: string;
+  shortName: string;
+  color: string;
+  accent: string;
+  url: string;
+}
+
+export const PLAID_INSTITUTIONS: InstitutionOption[] = [
+  {
+    id: "ins_sbi",
+    name: "State Bank of India",
+    shortName: "SBI",
+    color: "#1d4ed8",
+    accent: "#0f172a",
+    url: "onlinesbi.sbi",
+  },
+  {
+    id: "ins_hdfc",
+    name: "HDFC Bank",
+    shortName: "HDFC BANK",
+    color: "#004c8f",
+    accent: "#ed232a",
+    url: "hdfcbank.com",
+  },
+  {
+    id: "ins_icici",
+    name: "ICICI Bank",
+    shortName: "ICICI BANK",
+    color: "#f37e20",
+    accent: "#98252b",
+    url: "icicibank.com",
+  },
+  {
+    id: "ins_axis",
+    name: "Axis Bank",
+    shortName: "AXIS BANK",
+    color: "#97144d",
+    accent: "#5e0d30",
+    url: "axisbank.com",
+  },
+  {
+    id: "ins_kotak",
+    name: "Kotak Mahindra Bank",
+    shortName: "KOTAK",
+    color: "#ed1c24",
+    accent: "#003366",
+    url: "kotak.com",
+  },
+  {
+    id: "ins_chase",
+    name: "Chase",
+    shortName: "CHASE",
+    color: "#117aca",
+    accent: "#0b4f8c",
+    url: "chase.com",
+  },
+  {
+    id: "ins_bofa",
+    name: "Bank of America",
+    shortName: "BANK OF AMERICA",
+    color: "#dc1431",
+    accent: "#012169",
+    url: "bankofamerica.com",
+  },
+  {
+    id: "ins_wells",
+    name: "Wells Fargo",
+    shortName: "WELLS FARGO",
+    color: "#d71e28",
+    accent: "#ffcd41",
+    url: "wellsfargo.com",
+  },
+  {
+    id: "ins_citi",
+    name: "Citibank",
+    shortName: "citibank",
+    color: "#003b70",
+    accent: "#ef3340",
+    url: "citi.com",
+  },
+  {
+    id: "ins_usbank",
+    name: "U.S. Bank",
+    shortName: "usbank",
+    color: "#0c2074",
+    accent: "#d81e05",
+    url: "usbank.com",
+  },
+  {
+    id: "ins_capitalone",
+    name: "Capital One",
+    shortName: "Capital One",
+    color: "#004977",
+    accent: "#d03027",
+    url: "capitalone.com",
+  },
+  {
+    id: "ins_pnc",
+    name: "PNC Bank",
+    shortName: "PNC",
+    color: "#f58025",
+    accent: "#0069aa",
+    url: "pnc.com",
+  },
+  {
+    id: "ins_usaa",
+    name: "USAA",
+    shortName: "USAA",
+    color: "#12395b",
+    accent: "#b5985a",
+    url: "usaa.com",
+  },
+  {
+    id: "ins_amex",
+    name: "American Express",
+    shortName: "AMERICAN EXPRESS",
+    color: "#006fcf",
+    accent: "#00175a",
+    url: "americanexpress.com",
+  },
+  {
+    id: "ins_td",
+    name: "TD Bank",
+    shortName: "TD",
+    color: "#34b233",
+    accent: "#008a00",
+    url: "td.com",
+  },
+  {
+    id: "ins_regions",
+    name: "Regions Bank",
+    shortName: "REGIONS",
+    color: "#69be28",
+    accent: "#1f5a20",
+    url: "regions.com",
+  },
+  {
+    id: "ins_navy",
+    name: "Navy Federal Credit Union",
+    shortName: "NAVY FEDERAL",
+    color: "#003366",
+    accent: "#c59b27",
+    url: "navyfederal.org",
+  },
+];

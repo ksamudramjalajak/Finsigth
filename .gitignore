@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment files (never commit SMTP passwords or secrets)
+.env
+.env*.local
+
+# Local FinSight database
+data/finsight-db.json
